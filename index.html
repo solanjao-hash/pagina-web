@@ -5,37 +5,9 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>Solange</title>
-    <style>
-      header {
-        background-color: blueviolet;
-        color: blueviolet;
-      }
 
-      main {
-        background-color: rgb(202, 159, 241);
-        color: black;
-        text-align: center;
-        max-width: 800px;
-        margin: 0 auto;
-        border: 5px solid blueviolet;
-        padding: 16px;
-        text-align: center;
-      }
-
-      article{
-        display:flex;
-      }
-
-      img {
-        width: 170px;
-        height: 170px;
-      }
-
-      .autor {
-        font-weight: bold;
-      }
-    </style>
 
   </head>
 
@@ -48,6 +20,7 @@
       <article>
         <img src="Gemini_Generated_Image_judvyhjudvyhjudv.png" alt="imagem inicial">
         <div>
+          <h2>Meu primeiro post</h2>
           <p class="autor">Por:Solange Cistina de Souza Viana</p>
           <p>Quando eu terminar o ensino médio quero fazer pedagogia infantil</p>
           <p>Quero também visitar vários paises</p>
@@ -63,6 +36,7 @@
       <article>
         <img src="Gemini_Generated_Image_judvyhjudvyhjudv.png" alt="imagem inicial">
         <div>
+          <h2>Meu segundo post</h2>
           <p class="autor">Por:Solange Cistina de Souza Viana</p>
           <p>Quando eu terminar o ensino médio quero fazer pedagogia infantil</p>
           <p>Quero também visitar vários paises</p>
@@ -78,6 +52,7 @@
       <article>
         <img src="Gemini_Generated_Image_judvyhjudvyhjudv.png" alt="imagem inicial">
         <div>
+          <h2>Meu terceiro post</h2>
           <p class="autor">Por:Solange Cistina de Souza Viana</p>
           <p>Quando eu terminar o ensino médio quero fazer pedagogia infantil</p>
           <p>Quero também visitar vários paises</p>
@@ -90,28 +65,7 @@
         </div>
       </article>
     </main>
-
-
+<script src="script.js"></script>
   </body>
-  <script>
-    const botoes = document.querySelectorAll("button");
-    
-    botoes.forEach(function (botao) {
-    let curtiu = false;
-    botao.addEventListener("click", botaoClicado);
-    function botaoClicado() {
-    console.log("fui clicado");
-    let texto = botao.querySelector("span");
-    if (curtiu === false) {
-    texto.textContent++;
-    curtiu = true;
-    } else {
-    texto.textContent--;
-    curtiu = false;
-    }
-    
-    }
-    })
-    </script>
 
   </html>
